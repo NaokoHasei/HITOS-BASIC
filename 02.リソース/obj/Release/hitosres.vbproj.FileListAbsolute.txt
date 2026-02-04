@@ -1,0 +1,9 @@
+C:\HITOS\Ver5.00\bin\Release\hitosres.dll
+C:\HITOS\Ver5.00\bin\Release\hitosres.pdb
+C:\HITOS\Ver5.00\bin\Release\hitosres.xml
+C:\HITOS\Ver5.00\02.リソース\obj\Release\ResolveAssemblyReference.cache
+C:\HITOS\Ver5.00\02.リソース\obj\Release\hitosres.Resources.resources
+C:\HITOS\Ver5.00\02.リソース\obj\Release\hitosres.vbproj.GenerateResource.Cache
+C:\HITOS\Ver5.00\02.リソース\obj\Release\hitosres.dll
+C:\HITOS\Ver5.00\02.リソース\obj\Release\hitosres.xml
+C:\HITOS\Ver5.00\02.リソース\obj\Release\hitosres.pdb

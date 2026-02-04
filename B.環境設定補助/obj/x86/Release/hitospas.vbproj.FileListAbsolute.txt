@@ -1,0 +1,10 @@
+C:\HITOS\Ver5.00\bin\Release\hitospas.exe
+C:\HITOS\Ver5.00\bin\Release\hitospas.pdb
+C:\HITOS\Ver5.00\bin\Release\hitospas.xml
+C:\HITOS\Ver5.00\B.環境設定補助\obj\x86\Release\ResolveAssemblyReference.cache
+C:\HITOS\Ver5.00\B.環境設定補助\obj\x86\Release\hitospas.Form1.resources
+C:\HITOS\Ver5.00\B.環境設定補助\obj\x86\Release\hitospas.Resources.resources
+C:\HITOS\Ver5.00\B.環境設定補助\obj\x86\Release\hitospas.vbproj.GenerateResource.Cache
+C:\HITOS\Ver5.00\B.環境設定補助\obj\x86\Release\hitospas.exe
+C:\HITOS\Ver5.00\B.環境設定補助\obj\x86\Release\hitospas.xml
+C:\HITOS\Ver5.00\B.環境設定補助\obj\x86\Release\hitospas.pdb

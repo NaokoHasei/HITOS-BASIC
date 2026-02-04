@@ -1,0 +1,72 @@
+﻿<?xml version="1.0"?>
+<doc>
+<assembly>
+<name>
+hitossys
+</name>
+</assembly>
+<members>
+<member name="P:hitossys.My.Resources.Resources.ResourceManager">
+	<summary>
+  Returns the cached ResourceManager instance used by this class.
+</summary>
+</member><member name="P:hitossys.My.Resources.Resources.Culture">
+	<summary>
+  Overrides the current thread's CurrentUICulture property for all
+  resource lookups using this strongly typed resource class.
+</summary>
+</member><member name="T:hitossys.My.Resources.Resources">
+	<summary>
+  A strongly-typed resource class, for looking up localized strings, etc.
+</summary>
+</member><member name="F:hitossys.frmTM29.grdGdsCols.gds_cd">
+	<summary>商品コード</summary>
+</member><member name="F:hitossys.frmTM29.grdGdsCols.gds_grpnm">
+	<summary>商品区分名</summary>
+</member><member name="F:hitossys.frmTM29.grdGdsCols.maker_name">
+	<summary>メーカー名</summary>
+</member><member name="F:hitossys.frmTM29.grdGdsCols.cat_ctg_nm">
+	<summary>カタログカテゴリ</summary>
+</member><member name="F:hitossys.frmTM29.grdGdsCols.stor_ctg_nm">
+	<summary>自店カタログカテゴリ</summary>
+</member><member name="F:hitossys.frmTM29.grdGdsCols.gds_model">
+	<summary>商品機種</summary>
+</member><member name="F:hitossys.frmTM29.grdGdsCols.gds_type">
+	<summary>表品タイプ</summary>
+</member><member name="F:hitossys.frmTM29.grdGdsCols.gds_clr">
+	<summary>表品カラー</summary>
+</member><member name="F:hitossys.frmTM29.grdGdsCols.gds_year">
+	<summary>年式</summary>
+</member><member name="F:hitossys.frmTM29.grdGdsCols.gds_frmhed">
+	<summary>フレームナンバーHEAD</summary>
+</member><member name="F:hitossys.frmTM29.grdGdsCols.gds_ted">
+	<summary>排気量</summary>
+</member><member name="F:hitossys.frmTM29.grdGdsCols.hm_model">
+	<summary>社内機種</summary>
+</member><member name="F:hitossys.frmTM29.grdGdsCols.hm_type">
+	<summary>社内タイプ</summary>
+</member><member name="F:hitossys.frmTM29.grdGdsCols.hm_hes">
+	<summary>HES名</summary>
+</member><member name="F:hitossys.frmTM29.grdGdsCols.std_prc">
+	<summary>標準小売価格</summary>
+</member><member name="F:hitossys.frmTM29.grdGdsCols.std_wsprc">
+	<summary>基本仕切価格</summary>
+</member><member name="F:hitossys.frmTM29.grdGdsCols.gds_typecd">
+	<summary>商品区分コード</summary>
+</member><member name="F:hitossys.frmTM29.grdGdsCols.maker_cd">
+	<summary>メーカーコード</summary>
+</member><member name="F:hitossys.frmTM29.grdGdsCols.gds_enghed">
+	<summary>エンジンナンバーHEAD</summary>
+</member><member name="F:hitossys.frmTM29.grdGdsCols.cat_ctgcd">
+	<summary>カタログカテゴリコード</summary>
+</member><member name="F:hitossys.frmTM29.grdGdsCols.store_ctgcd">
+	<summary>自店カテゴリコード</summary>
+</member><member name="F:hitossys.frmTM29.grdGdsCols.gdsrgt_typecd">
+	<summary>登録区分コード</summary>
+</member><member name="F:hitossys.frmTM29.grdGdsCols.last_update">
+	<summary>最終更新日時</summary>
+</member><member name="T:hitossys.frmTM29.grdGdsCols">
+	<summary>grdGdsグリッドカラム番号</summary>
+</member>
+</members>
+</doc>

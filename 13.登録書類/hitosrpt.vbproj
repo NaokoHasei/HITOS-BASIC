@@ -1,0 +1,361 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="3.5" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">x86</Platform>
+    <ProductVersion>9.0.21022</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{F9CFC94F-D8A4-499B-820C-4A3E0403B3D7}</ProjectGuid>
+    <DefineConstants>WIN32=True</DefineConstants>
+    <OutputType>WinExe</OutputType>
+    <TargetFrameworkVersion>v3.5</TargetFrameworkVersion>
+    <StartupObject>Sub Main</StartupObject>
+    <RootNamespace>hitosrpt</RootNamespace>
+    <AssemblyName>hitosrpt</AssemblyName>
+    <MyType>WindowsFormsWithCustomSubMain</MyType>
+    <OptionStrict>Off</OptionStrict>
+    <ApplicationIcon>9001HITOS.ico</ApplicationIcon>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|x86' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <DefineConstants>WIN32=True</DefineConstants>
+    <OutputPath>..\bin\Debug\</OutputPath>
+    <DocumentationFile>hitosrpt.xml</DocumentationFile>
+    <PlatformTarget>x86</PlatformTarget>
+    <NoWarn>41999,42016,42017,42018,42019,42024,42030,42032,42036,42099,42104,42105,42106,42107,42108,42109</NoWarn>
+    <RegisterForComInterop>False</RegisterForComInterop>
+    <UseVSHostingProcess>false</UseVSHostingProcess>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|x86' ">
+    <DebugType>pdbonly</DebugType>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <DefineConstants>WIN32=True</DefineConstants>
+    <Optimize>true</Optimize>
+    <OutputPath>..\bin\Release\</OutputPath>
+    <DocumentationFile>hitosrpt.xml</DocumentationFile>
+    <PlatformTarget>x86</PlatformTarget>
+    <NoWarn>41999,42016,42017,42018,42019,42024,42030,42032,42036,42099,42104,42105,42106,42107,42108,42109</NoWarn>
+    <RegisterForComInterop>False</RegisterForComInterop>
+    <UseVSHostingProcess>false</UseVSHostingProcess>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="ActiveTabs, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b5560f044823c548, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\OCX\Sstabs2_WPOCX\bin\Release\ActiveTabs.dll</HintPath>
+    </Reference>
+    <Reference Include="AxDate60, Version=1.0.0.0, Culture=neutral, PublicKeyToken=b5560f044823c548, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\OCX\DATE60_WPOCX\bin\Release\AxDate60.dll</HintPath>
+    </Reference>
+    <Reference Include="AxMask60, Version=1.0.0.0, Culture=neutral, PublicKeyToken=b5560f044823c548, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\OCX\MASK60_WPOCX\bin\Release\AxMask60.dll</HintPath>
+    </Reference>
+    <Reference Include="AxNumber60, Version=1.0.0.0, Culture=neutral, PublicKeyToken=b5560f044823c548, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\OCX\NUMBER60_WPOCX\bin\Release\AxNumber60.dll</HintPath>
+    </Reference>
+    <Reference Include="AxPostal60, Version=1.0.0.0, Culture=neutral, PublicKeyToken=b5560f044823c548, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\OCX\Postal60_WPOCX\bin\Release\AxPostal60.dll</HintPath>
+    </Reference>
+    <Reference Include="AxSstabs2, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b5560f044823c548, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\OCX\Sstabs2_WPOCX\bin\Release\AxSstabs2.dll</HintPath>
+    </Reference>
+    <Reference Include="AxText60, Version=1.0.0.0, Culture=neutral, PublicKeyToken=b5560f044823c548, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\OCX\TEXT60_WPOCX\bin\Release\AxText60.dll</HintPath>
+    </Reference>
+    <Reference Include="AxVsflex7, Version=1.0.0.0, Culture=neutral, PublicKeyToken=b5560f044823c548, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\OCX\VSFLEX7_WPOCX\bin\Release\AxVsflex7.dll</HintPath>
+    </Reference>
+    <Reference Include="AxVsflex7L, Version=1.0.0.0, Culture=neutral, PublicKeyToken=b5560f044823c548, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\OCX\VSFLEX7L_WPOCX\bin\Release\AxVsflex7L.dll</HintPath>
+    </Reference>
+    <Reference Include="AxxCombo, Version=4.2.0.0, Culture=neutral, PublicKeyToken=b5560f044823c548, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\OCX\xCombo_WPOCX\bin\Release\AxxCombo.dll</HintPath>
+    </Reference>
+    <Reference Include="AxxDrop, Version=4.1.0.0, Culture=neutral, PublicKeyToken=b5560f044823c548, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\OCX\xDrop_WPOCX\bin\Release\AxxDrop.dll</HintPath>
+    </Reference>
+    <Reference Include="C1.Win.C1Command.2, Version=2.0.20102.19455, Culture=neutral, PublicKeyToken=e808566f358766d8, processorArchitecture=MSIL" />
+    <Reference Include="CodeArchitects.VBMigrationEngine, Version=1.0.0.0, Culture=neutral, PublicKeyToken=6fa08012ab7037a4, processorArchitecture=x86">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\OCX\DATE60_WPOCX\bin\Release\CodeArchitects.VBMigrationEngine.dll</HintPath>
+    </Reference>
+    <Reference Include="GrapeCity.Framework.InputMan.v21, Version=2.1.2010.303, Culture=neutral, PublicKeyToken=fdd90f5c44b73170" />
+    <Reference Include="GrapeCity.Win.Editors.v60, Version=6.0.2010.518, Culture=neutral, PublicKeyToken=0ce01a33ce55ca12" />
+    <Reference Include="hitoscom, Version=5.0.0.0, Culture=neutral, processorArchitecture=x86">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="hitossub, Version=5.0.0.0, Culture=neutral, processorArchitecture=x86">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Microsoft.Office.Interop.Excel, Version=12.0.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\OCX\TEXT60_WPOCX\bin\Release\Microsoft.Office.Interop.Excel.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Vbe.Interop, Version=12.0.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\OCX\TEXT60_WPOCX\bin\Release\Microsoft.Vbe.Interop.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.VisualBasic.Compatibility" />
+    <Reference Include="System" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Design" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Drawing.Design" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Core">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Xml.Linq">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data.DataSetExtensions">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="CodeArchitects.VBLibrary, Version=1.0.0.0, Culture=neutral, PublicKeyToken=3c0f03a050e3c4e0">
+      <Private>True</Private>
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>SupportDLLs\CodeArchitects.VBLibrary.dll</HintPath>
+    </Reference>
+    <Reference Include="Threed, Version=3.0.0.0, Culture=neutral, PublicKeyToken=b5560f044823c548, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\OCX\ssa3d30_WPOCX\bin\Release\Threed.dll</HintPath>
+    </Reference>
+    <Reference Include="VSFlex7, Version=1.0.0.0, Culture=neutral, PublicKeyToken=b5560f044823c548, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\OCX\VSFLEX7_WPOCX\bin\Release\VSFlex7.dll</HintPath>
+    </Reference>
+    <Reference Include="VSFLEX7_WPOCX, Version=1.0.4067.26815, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\OCX\VSFLEX7_WPOCX\bin\Release\VSFLEX7_WPOCX.dll</HintPath>
+    </Reference>
+    <Reference Include="xCombo_WPOCX, Version=1.0.4067.26293, Culture=neutral, PublicKeyToken=null">
+      <Private>True</Private>
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\ocx\xcombo_wpocx\bin\release\xCombo_WPOCX.dll</HintPath>
+    </Reference>
+    <Reference Include="StdType, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b5560f044823c548">
+      <Private>True</Private>
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\ocx\sslstbar_wpocx\bin\release\StdType.dll</HintPath>
+    </Reference>
+    <Reference Include="xCmnObjs, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b5560f044823c548">
+      <Private>True</Private>
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\ocx\xcombo_wpocx\bin\release\xCmnObjs.dll</HintPath>
+    </Reference>
+    <Reference Include="xComboLib, Version=4.2.0.0, Culture=neutral, PublicKeyToken=b5560f044823c548">
+      <Private>True</Private>
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\ocx\xcombo_wpocx\bin\release\xComboLib.dll</HintPath>
+    </Reference>
+    <Reference Include="xDrop_WPOCX, Version=1.0.4067.26269, Culture=neutral, PublicKeyToken=null">
+      <Private>True</Private>
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\ocx\xdrop_wpocx\bin\release\xDrop_WPOCX.dll</HintPath>
+    </Reference>
+    <Reference Include="xDropLib, Version=4.1.0.0, Culture=neutral, PublicKeyToken=b5560f044823c548">
+      <Private>True</Private>
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\ocx\xdrop_wpocx\bin\release\xDropLib.dll</HintPath>
+    </Reference>
+    <Reference Include="NUMBER60_WPOCX, Version=1.0.4067.26368, Culture=neutral, PublicKeyToken=null">
+      <Private>True</Private>
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\ocx\number60_wpocx\bin\release\NUMBER60_WPOCX.dll</HintPath>
+    </Reference>
+    <Reference Include="imNumber6, Version=1.0.0.0, Culture=neutral, PublicKeyToken=b5560f044823c548">
+      <Private>True</Private>
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\ocx\number60_wpocx\bin\release\imNumber6.dll</HintPath>
+    </Reference>
+    <Reference Include="TEXT60_WPOCX, Version=1.0.4066.29515, Culture=neutral, PublicKeyToken=null">
+      <Private>True</Private>
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\ocx\text60_wpocx\bin\release\TEXT60_WPOCX.dll</HintPath>
+    </Reference>
+    <Reference Include="imText6, Version=1.0.0.0, Culture=neutral, PublicKeyToken=b5560f044823c548">
+      <Private>True</Private>
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\ocx\text60_wpocx\bin\release\imText6.dll</HintPath>
+    </Reference>
+    <Reference Include="Postal60_WPOCX, Version=1.0.4067.26358, Culture=neutral, PublicKeyToken=null">
+      <Private>True</Private>
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\ocx\postal60_wpocx\bin\release\Postal60_WPOCX.dll</HintPath>
+    </Reference>
+    <Reference Include="imMask6, Version=1.0.0.0, Culture=neutral, PublicKeyToken=b5560f044823c548">
+      <Private>True</Private>
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\ocx\mask60_wpocx\bin\release\imMask6.dll</HintPath>
+    </Reference>
+    <Reference Include="imPostal6Ctl, Version=1.0.0.0, Culture=neutral, PublicKeyToken=b5560f044823c548">
+      <Private>True</Private>
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\ocx\postal60_wpocx\bin\release\imPostal6Ctl.dll</HintPath>
+    </Reference>
+    <Reference Include="DATE60_WPOCX, Version=1.0.4067.26395, Culture=neutral, PublicKeyToken=null">
+      <Private>True</Private>
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\ocx\date60_wpocx\bin\release\DATE60_WPOCX.dll</HintPath>
+    </Reference>
+    <Reference Include="imDate6, Version=1.0.0.0, Culture=neutral, PublicKeyToken=b5560f044823c548">
+      <Private>True</Private>
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\OCX\DATE60_WPOCX\bin\Release\imDate6.dll</HintPath>
+    </Reference>
+    <Reference Include="VSFLEX7L_WPOCX, Version=1.0.4067.26826, Culture=neutral, PublicKeyToken=null">
+      <Private>True</Private>
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\ocx\vsflex7l_wpocx\bin\release\VSFLEX7L_WPOCX.dll</HintPath>
+    </Reference>
+    <Reference Include="VSFlex7L, Version=1.0.0.0, Culture=neutral, PublicKeyToken=b5560f044823c548">
+      <Private>True</Private>
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\ocx\vsflex7l_wpocx\bin\release\VSFlex7L.dll</HintPath>
+    </Reference>
+    <Reference Include="Sstabs2_WPOCX, Version=1.0.4067.26873, Culture=neutral, PublicKeyToken=null">
+      <Private>True</Private>
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\ocx\sstabs2_wpocx\bin\release\Sstabs2_WPOCX.dll</HintPath>
+    </Reference>
+    <Reference Include="MASK60_WPOCX, Version=1.0.4067.26383, Culture=neutral, PublicKeyToken=null">
+      <Private>True</Private>
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\ocx\mask60_wpocx\bin\release\MASK60_WPOCX.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Import Include="Microsoft.VisualBasic" />
+    <Import Include="System" />
+    <Import Include="System.Collections" />
+    <Import Include="System.Collections.Generic" />
+    <Import Include="System.Data" />
+    <Import Include="System.Drawing" />
+    <Import Include="System.Diagnostics" />
+    <Import Include="System.Windows.Forms" />
+    <Import Include="System.Linq" />
+    <Import Include="System.Xml.Linq" />
+    <Import Include="CodeArchitects.VB6Library" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="frmTR01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmTR01.Designer.vb">
+      <DependentUpon>frmTR01.vb</DependentUpon>
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HITOS_DEF.vb" />
+    <Compile Include="mdlTRJB_main.vb" />
+    <Compile Include="My Project\AssemblyInfo.vb" />
+    <Compile Include="My Project\VisualBasic6.Support.vb" />
+    <Compile Include="My Project\Application.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Application.myapp</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Resources.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Settings.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="frmTR01.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>frmTR01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="My Project\licenses.licx" />
+    <EmbeddedResource Include="My Project\Resources.resx">
+      <Generator>VbMyResourcesResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.vb</LastGenOutput>
+      <CustomToolNamespace>My.Resources</CustomToolNamespace>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="My Project\Application.myapp">
+      <Generator>MyApplicationCodeGenerator</Generator>
+      <LastGenOutput>Application.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="My Project\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <CustomToolNamespace>My</CustomToolNamespace>
+      <LastGenOutput>Settings.Designer.vb</LastGenOutput>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bmp9004.bmp" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.config" />
+    <None Include="Resources\bmp9007.bmp" />
+  </ItemGroup>
+  <ItemGroup>
+    <COMReference Include="ADODB">
+      <Guid>{00000205-0000-0010-8000-00AA006D2EA4}</Guid>
+      <VersionMajor>2</VersionMajor>
+      <VersionMinor>5</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>primary</WrapperTool>
+      <Isolated>False</Isolated>
+    </COMReference>
+    <COMReference Include="AxThreed">
+      <Guid>{065E6FD1-1BF9-11D2-BAE8-00104B9E0792}</Guid>
+      <VersionMajor>3</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>aximp</WrapperTool>
+      <Isolated>False</Isolated>
+    </COMReference>
+    <COMReference Include="stdole">
+      <Guid>{00020430-0000-0000-C000-000000000046}</Guid>
+      <VersionMajor>2</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>primary</WrapperTool>
+      <Isolated>False</Isolated>
+    </COMReference>
+    <COMReference Include="Threed1">
+      <Guid>{065E6FD1-1BF9-11D2-BAE8-00104B9E0792}</Guid>
+      <VersionMajor>3</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>tlbimp</WrapperTool>
+      <Isolated>False</Isolated>
+    </COMReference>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="9001HITOS.ico" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.VisualBasic.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

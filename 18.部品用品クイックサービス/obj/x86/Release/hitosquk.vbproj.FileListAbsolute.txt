@@ -1,0 +1,16 @@
+C:\HITOS\Ver5.00\bin\Release\hitosquk.exe
+C:\HITOS\Ver5.00\bin\Release\hitosquk.pdb
+C:\HITOS\Ver5.00\bin\Release\hitosquk.xml
+C:\HITOS\Ver5.00\18.部品用品クイックサービス\obj\x86\Release\ResolveAssemblyReference.cache
+C:\HITOS\Ver5.00\18.部品用品クイックサービス\obj\x86\Release\hitosquk.vbproj.ResolveComReference.cache
+C:\HITOS\Ver5.00\18.部品用品クイックサービス\obj\x86\Release\hitosquk.frmBY01.resources
+C:\HITOS\Ver5.00\18.部品用品クイックサービス\obj\x86\Release\hitosquk.frmBY02.resources
+C:\HITOS\Ver5.00\18.部品用品クイックサービス\obj\x86\Release\hitosquk.frmBY03.resources
+C:\HITOS\Ver5.00\18.部品用品クイックサービス\obj\x86\Release\hitosquk.frmBY04.resources
+C:\HITOS\Ver5.00\18.部品用品クイックサービス\obj\x86\Release\hitosquk.WaitForm.resources
+C:\HITOS\Ver5.00\18.部品用品クイックサービス\obj\x86\Release\hitosquk.Resources.resources
+C:\HITOS\Ver5.00\18.部品用品クイックサービス\obj\x86\Release\hitosquk.vbproj.GenerateResource.Cache
+C:\HITOS\Ver5.00\18.部品用品クイックサービス\obj\x86\Release\hitosquk.exe.licenses
+C:\HITOS\Ver5.00\18.部品用品クイックサービス\obj\x86\Release\hitosquk.exe
+C:\HITOS\Ver5.00\18.部品用品クイックサービス\obj\x86\Release\hitosquk.xml
+C:\HITOS\Ver5.00\18.部品用品クイックサービス\obj\x86\Release\hitosquk.pdb

@@ -1,0 +1,9 @@
+SCC = This is a Source Code Control file
+
+[HITOSRES.sln]
+SCC_Aux_Path = "\\sv-resource\VSS\HITOS"
+SCC_Project_Name = "$/HITOS/Ver5.00/02.リソース", AAIBAAAA
+
+[hitosres.vbproj]
+SCC_Aux_Path = "\\sv-resource\VSS\HITOS"
+SCC_Project_Name = "$/HITOS/Ver5.00/02.リソース", AAIBAAAA

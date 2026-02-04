@@ -1,0 +1,10 @@
+C:\HITOS\Ver5.00\bin\Debug\BackupFormat.exe
+C:\HITOS\Ver5.00\bin\Debug\BackupFormat.pdb
+C:\HITOS\Ver5.00\bin\Debug\BackupFormat.xml
+C:\HITOS\Ver5.00\帳票バックアップツール\obj\x86\Debug\ResolveAssemblyReference.cache
+C:\HITOS\Ver5.00\帳票バックアップツール\obj\x86\Debug\BackupFormat.frmMain.resources
+C:\HITOS\Ver5.00\帳票バックアップツール\obj\x86\Debug\BackupFormat.Resources.resources
+C:\HITOS\Ver5.00\帳票バックアップツール\obj\x86\Debug\BackupFormat.vbproj.GenerateResource.Cache
+C:\HITOS\Ver5.00\帳票バックアップツール\obj\x86\Debug\BackupFormat.exe
+C:\HITOS\Ver5.00\帳票バックアップツール\obj\x86\Debug\BackupFormat.xml
+C:\HITOS\Ver5.00\帳票バックアップツール\obj\x86\Debug\BackupFormat.pdb

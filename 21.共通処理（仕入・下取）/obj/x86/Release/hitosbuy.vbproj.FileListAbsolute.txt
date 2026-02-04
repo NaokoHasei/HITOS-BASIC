@@ -1,0 +1,10 @@
+C:\HITOS\Ver5.00\bin\Release\hitosbuy.dll
+C:\HITOS\Ver5.00\bin\Release\hitosbuy.pdb
+C:\HITOS\Ver5.00\bin\Release\hitosbuy.xml
+C:\HITOS\Ver5.00\21.共通処理（仕入・下取）\obj\x86\Release\ResolveAssemblyReference.cache
+C:\HITOS\Ver5.00\21.共通処理（仕入・下取）\obj\x86\Release\hitosbuy.vbproj.ResolveComReference.cache
+C:\HITOS\Ver5.00\21.共通処理（仕入・下取）\obj\x86\Release\hitosbuy.Resources.resources
+C:\HITOS\Ver5.00\21.共通処理（仕入・下取）\obj\x86\Release\hitosbuy.vbproj.GenerateResource.Cache
+C:\HITOS\Ver5.00\21.共通処理（仕入・下取）\obj\x86\Release\hitosbuy.dll
+C:\HITOS\Ver5.00\21.共通処理（仕入・下取）\obj\x86\Release\hitosbuy.xml
+C:\HITOS\Ver5.00\21.共通処理（仕入・下取）\obj\x86\Release\hitosbuy.pdb

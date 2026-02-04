@@ -1,0 +1,10 @@
+C:\HITOS\Ver5.00\bin\Release\hitosset.exe
+C:\HITOS\Ver5.00\bin\Release\hitosset.pdb
+C:\HITOS\Ver5.00\bin\Release\hitosset.xml
+C:\HITOS\Ver5.00\A.環境設定\obj\x86\Release\ResolveAssemblyReference.cache
+C:\HITOS\Ver5.00\A.環境設定\obj\x86\Release\hitosset.Form1.resources
+C:\HITOS\Ver5.00\A.環境設定\obj\x86\Release\hitosset.Resources.resources
+C:\HITOS\Ver5.00\A.環境設定\obj\x86\Release\hitosset.vbproj.GenerateResource.Cache
+C:\HITOS\Ver5.00\A.環境設定\obj\x86\Release\hitosset.exe
+C:\HITOS\Ver5.00\A.環境設定\obj\x86\Release\hitosset.xml
+C:\HITOS\Ver5.00\A.環境設定\obj\x86\Release\hitosset.pdb

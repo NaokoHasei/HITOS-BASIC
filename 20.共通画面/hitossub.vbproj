@@ -1,0 +1,372 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="3.5" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">x86</Platform>
+    <ProductVersion>9.0.21022</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{039F8F0B-8E33-4344-86B1-1DE426EECDE9}</ProjectGuid>
+    <DefineConstants>WIN32=True</DefineConstants>
+    <OutputType>Library</OutputType>
+    <TargetFrameworkVersion>v3.5</TargetFrameworkVersion>
+    <StartupObject>
+    </StartupObject>
+    <RootNamespace>hitossub</RootNamespace>
+    <AssemblyName>hitossub</AssemblyName>
+    <MyType>WindowsForms</MyType>
+    <OptionStrict>Off</OptionStrict>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|x86' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <DefineConstants>WIN32=True</DefineConstants>
+    <OutputPath>..\bin\Debug\</OutputPath>
+    <DocumentationFile>hitossub.xml</DocumentationFile>
+    <PlatformTarget>x86</PlatformTarget>
+    <NoWarn>41999,42016,42017,42018,42019,42024,42030,42032,42036,42099,42104,42105,42106,42107,42108,42109</NoWarn>
+    <RegisterForComInterop>False</RegisterForComInterop>
+    <UseVSHostingProcess>false</UseVSHostingProcess>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|x86' ">
+    <DebugType>pdbonly</DebugType>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <DefineConstants>WIN32=True</DefineConstants>
+    <Optimize>true</Optimize>
+    <OutputPath>..\bin\Release\</OutputPath>
+    <DocumentationFile>hitossub.xml</DocumentationFile>
+    <PlatformTarget>x86</PlatformTarget>
+    <NoWarn>41999,42016,42017,42018,42019,42024,42030,42032,42036,42099,42104,42105,42106,42107,42108,42109</NoWarn>
+    <RegisterForComInterop>False</RegisterForComInterop>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Core">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Xml.Linq">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="CodeArchitects.VBLibrary, Version=1.0.0.0, Culture=neutral, PublicKeyToken=3c0f03a050e3c4e0">
+      <Private>True</Private>
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>SupportDLLs\CodeArchitects.VBLibrary.dll</HintPath>
+    </Reference>
+    <Reference Include="xDrop_WPOCX, Version=1.0.4067.26269, Culture=neutral, PublicKeyToken=null">
+      <Private>True</Private>
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\ocx\xdrop_wpocx\bin\release\xDrop_WPOCX.dll</HintPath>
+    </Reference>
+    <Reference Include="AxxDrop, Version=4.1.0.0, Culture=neutral, PublicKeyToken=b5560f044823c548">
+      <Private>True</Private>
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\ocx\xdrop_wpocx\bin\release\AxxDrop.dll</HintPath>
+    </Reference>
+    <Reference Include="xCombo_WPOCX, Version=1.0.4067.26293, Culture=neutral, PublicKeyToken=null">
+      <Private>True</Private>
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\ocx\xcombo_wpocx\bin\release\xCombo_WPOCX.dll</HintPath>
+    </Reference>
+    <Reference Include="AxxCombo, Version=4.2.0.0, Culture=neutral, PublicKeyToken=b5560f044823c548">
+      <Private>True</Private>
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\ocx\xcombo_wpocx\bin\release\AxxCombo.dll</HintPath>
+    </Reference>
+    <Reference Include="DATE60_WPOCX, Version=1.0.4067.26395, Culture=neutral, PublicKeyToken=null">
+      <Private>True</Private>
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\ocx\date60_wpocx\bin\release\DATE60_WPOCX.dll</HintPath>
+    </Reference>
+    <Reference Include="AxDate60, Version=1.0.0.0, Culture=neutral, PublicKeyToken=b5560f044823c548">
+      <Private>True</Private>
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\ocx\date60_wpocx\bin\release\AxDate60.dll</HintPath>
+    </Reference>
+    <Reference Include="VSFlex7, Version=1.0.0.0, Culture=neutral, PublicKeyToken=b5560f044823c548">
+      <Private>True</Private>
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\ocx\vsflex7_wpocx\bin\release\VSFlex7.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Import Include="Microsoft.VisualBasic" />
+    <Import Include="System" />
+    <Import Include="System.Collections" />
+    <Import Include="System.Collections.Generic" />
+    <Import Include="System.Data" />
+    <Import Include="System.Drawing" />
+    <Import Include="System.Diagnostics" />
+    <Import Include="System.Windows.Forms" />
+    <Import Include="System.Linq" />
+    <Import Include="System.Xml.Linq" />
+    <Import Include="CodeArchitects.VB6Library" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="frmInfo.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmInfo.Designer.vb">
+      <DependentUpon>frmInfo.vb</DependentUpon>
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmKJ02.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmKJ02.Designer.vb">
+      <DependentUpon>frmKJ02.vb</DependentUpon>
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmKJ03.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmKJ03.Designer.vb">
+      <DependentUpon>frmKJ03.vb</DependentUpon>
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmKJ04.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmKJ04.Designer.vb">
+      <DependentUpon>frmKJ04.vb</DependentUpon>
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmKJ06.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmKJ06.Designer.vb">
+      <DependentUpon>frmKJ06.vb</DependentUpon>
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmKJ07.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmKJ07.Designer.vb">
+      <DependentUpon>frmKJ07.vb</DependentUpon>
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmKJ07_Picture.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmKJ07_Picture.Designer.vb">
+      <DependentUpon>frmKJ07_Picture.vb</DependentUpon>
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmKJ08.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmKJ08.Designer.vb">
+      <DependentUpon>frmKJ08.vb</DependentUpon>
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmKJ09.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmKJ09.Designer.vb">
+      <DependentUpon>frmKJ09.vb</DependentUpon>
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmKJ10.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmKJ10.Designer.vb">
+      <DependentUpon>frmKJ10.vb</DependentUpon>
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmKJ11.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmKJ11.Designer.vb">
+      <DependentUpon>frmKJ11.vb</DependentUpon>
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmMsgKJ02.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmMsgKJ02.Designer.vb">
+      <DependentUpon>frmMsgKJ02.vb</DependentUpon>
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmSH05.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmSH05.Designer.vb">
+      <DependentUpon>frmSH05.vb</DependentUpon>
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmSH07.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmSH07.Designer.vb">
+      <DependentUpon>frmSH07.vb</DependentUpon>
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="VbReport.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="VbReport.Designer.vb">
+      <DependentUpon>VbReport.vb</DependentUpon>
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HITOS_DEF2.vb" />
+    <Compile Include="HITOSSUB01.vb" />
+    <Compile Include="Kj02001.vb" />
+    <Compile Include="Kj07001.vb" />
+    <Compile Include="Kj10001.vb" />
+    <Compile Include="Report.vb" />
+    <Compile Include="ReportMdl.vb" />
+    <Compile Include="Sh05001.vb" />
+    <Compile Include="Sh07001.vb" />
+    <Compile Include="WaitForm.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="WaitForm.Designer.vb">
+      <DependentUpon>WaitForm.vb</DependentUpon>
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="My Project\AssemblyInfo.vb" />
+    <Compile Include="My Project\VisualBasic6.Support.vb" />
+    <Compile Include="My Project\Application.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Application.myapp</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Resources.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Settings.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="frmInfo.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>frmInfo.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmKJ02.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>frmKJ02.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmKJ03.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>frmKJ03.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmKJ04.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>frmKJ04.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmKJ06.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>frmKJ06.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmKJ07.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>frmKJ07.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmKJ07_Picture.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>frmKJ07_Picture.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmKJ08.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>frmKJ08.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmKJ09.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>frmKJ09.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmKJ10.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>frmKJ10.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmKJ11.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>frmKJ11.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmMsgKJ02.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>frmMsgKJ02.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmSH05.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>frmSH05.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmSH07.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>frmSH07.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="My Project\licenses.licx" />
+    <EmbeddedResource Include="VbReport.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>VbReport.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="WaitForm.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>WaitForm.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="My Project\Resources.resx">
+      <Generator>VbMyResourcesResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.vb</LastGenOutput>
+      <CustomToolNamespace>My.Resources</CustomToolNamespace>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="My Project\Application.myapp">
+      <Generator>MyApplicationCodeGenerator</Generator>
+      <LastGenOutput>Application.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="My Project\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <CustomToolNamespace>My</CustomToolNamespace>
+      <LastGenOutput>Settings.Designer.vb</LastGenOutput>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="C1.Win.C1Command.2, Version=2.0.20102.19455, Culture=neutral, PublicKeyToken=e808566f358766d8, processorArchitecture=MSIL" />
+    <Reference Include="C1.Win.C1FlexGrid.2, Version=2.6.20101.546, Culture=neutral, PublicKeyToken=79882d576c6336da" />
+    <Reference Include="GrapeCity.Framework.InputMan.v21, Version=2.1.2010.303, Culture=neutral, PublicKeyToken=fdd90f5c44b73170" />
+    <Reference Include="GrapeCity.Win.Editors.v60, Version=6.0.2010.518, Culture=neutral, PublicKeyToken=0ce01a33ce55ca12" />
+    <Reference Include="hitoscom, Version=5.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\bin\Release\hitoscom.dll</HintPath>
+    </Reference>
+    <Reference Include="VBReport7.Document, Version=7.0.3271.3903, Culture=neutral, PublicKeyToken=7083b412cec9b2a4, processorArchitecture=x86" />
+    <Reference Include="VBReport7.Viewer, Version=7.0.3271.3903, Culture=neutral, PublicKeyToken=be6d2ee4ac935b30, processorArchitecture=x86" />
+    <Reference Include="VBReport7.Xls.Report, Version=7.0.3271.3903, Culture=neutral, PublicKeyToken=b3a206616ceec96d, processorArchitecture=x86" />
+  </ItemGroup>
+  <ItemGroup>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bmp9004.bmp" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bmp9007.bmp" />
+  </ItemGroup>
+  <ItemGroup>
+    <COMReference Include="ADODB">
+      <Guid>{00000205-0000-0010-8000-00AA006D2EA4}</Guid>
+      <VersionMajor>2</VersionMajor>
+      <VersionMinor>5</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>primary</WrapperTool>
+      <Isolated>False</Isolated>
+    </COMReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.VisualBasic.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

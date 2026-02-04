@@ -1,0 +1,15 @@
+C:\HITOS\Ver5.00\bin\Release\hitoscst.exe.config
+C:\HITOS\Ver5.00\bin\Release\hitoscst.exe
+C:\HITOS\Ver5.00\bin\Release\hitoscst.pdb
+C:\HITOS\Ver5.00\bin\Release\hitoscst.xml
+C:\HITOS\Ver5.00\11.お客様情報設定\obj\x86\Release\ResolveAssemblyReference.cache
+C:\HITOS\Ver5.00\11.お客様情報設定\obj\x86\Release\hitoscst.vbproj.ResolveComReference.cache
+C:\HITOS\Ver5.00\11.お客様情報設定\obj\x86\Release\hitoscst.frmKJ01.resources
+C:\HITOS\Ver5.00\11.お客様情報設定\obj\x86\Release\hitoscst.frmKJ01_Picture.resources
+C:\HITOS\Ver5.00\11.お客様情報設定\obj\x86\Release\hitoscst.WaitForm.resources
+C:\HITOS\Ver5.00\11.お客様情報設定\obj\x86\Release\hitoscst.Resources.resources
+C:\HITOS\Ver5.00\11.お客様情報設定\obj\x86\Release\hitoscst.vbproj.GenerateResource.Cache
+C:\HITOS\Ver5.00\11.お客様情報設定\obj\x86\Release\hitoscst.exe.licenses
+C:\HITOS\Ver5.00\11.お客様情報設定\obj\x86\Release\hitoscst.exe
+C:\HITOS\Ver5.00\11.お客様情報設定\obj\x86\Release\hitoscst.xml
+C:\HITOS\Ver5.00\11.お客様情報設定\obj\x86\Release\hitoscst.pdb

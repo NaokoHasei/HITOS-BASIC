@@ -1,0 +1,20 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 10.00
+# Visual Studio 2008
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "hitoscst", "hitoscst.vbproj", "{1708253F-96A4-4C28-B24B-D3C74396373A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x86 = Debug|x86
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+ {1708253F-96A4-4C28-B24B-D3C74396373A}.Debug|x86.ActiveCfg = Debug|x86
+		{1708253F-96A4-4C28-B24B-D3C74396373A}.Debug|x86.Build.0 = Debug|x86
+		{1708253F-96A4-4C28-B24B-D3C74396373A}.Release|x86.ActiveCfg = Release|x86
+		{1708253F-96A4-4C28-B24B-D3C74396373A}.Release|x86.Build.0 = Release|x86
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,13 @@
+C:\HITOS\Ver5.00\bin\Release\hitosape.exe
+C:\HITOS\Ver5.00\bin\Release\hitosape.pdb
+C:\HITOS\Ver5.00\bin\Release\hitosape.xml
+C:\HITOS\Ver5.00\22.APE連携\obj\x86\Release\ResolveAssemblyReference.cache
+C:\HITOS\Ver5.00\22.APE連携\obj\x86\Release\hitosape.vbproj.ResolveComReference.cache
+C:\HITOS\Ver5.00\22.APE連携\obj\x86\Release\hitosape.frmAP01.resources
+C:\HITOS\Ver5.00\22.APE連携\obj\x86\Release\hitosape.WaitForm.resources
+C:\HITOS\Ver5.00\22.APE連携\obj\x86\Release\hitosape.Resources.resources
+C:\HITOS\Ver5.00\22.APE連携\obj\x86\Release\hitosape.vbproj.GenerateResource.Cache
+C:\HITOS\Ver5.00\22.APE連携\obj\x86\Release\hitosape.exe.licenses
+C:\HITOS\Ver5.00\22.APE連携\obj\x86\Release\hitosape.exe
+C:\HITOS\Ver5.00\22.APE連携\obj\x86\Release\hitosape.xml
+C:\HITOS\Ver5.00\22.APE連携\obj\x86\Release\hitosape.pdb

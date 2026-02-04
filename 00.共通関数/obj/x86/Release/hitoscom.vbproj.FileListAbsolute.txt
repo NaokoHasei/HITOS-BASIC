@@ -1,0 +1,14 @@
+C:\HITOS\Ver5.00\bin\Release\hitoscom.dll
+C:\HITOS\Ver5.00\bin\Release\hitoscom.pdb
+C:\HITOS\Ver5.00\bin\Release\hitoscom.xml
+C:\HITOS\Ver5.00\00.共通関数\obj\x86\Release\ResolveAssemblyReference.cache
+C:\HITOS\Ver5.00\00.共通関数\obj\x86\Release\hitoscom.vbproj.ResolveComReference.cache
+C:\HITOS\Ver5.00\00.共通関数\obj\x86\Release\hitoscom.frmZZ00_AdrSearch.resources
+C:\HITOS\Ver5.00\00.共通関数\obj\x86\Release\hitoscom.frmZZ00_InputPswd.resources
+C:\HITOS\Ver5.00\00.共通関数\obj\x86\Release\hitoscom.WaitForm.resources
+C:\HITOS\Ver5.00\00.共通関数\obj\x86\Release\hitoscom.Resources.resources
+C:\HITOS\Ver5.00\00.共通関数\obj\x86\Release\hitoscom.vbproj.GenerateResource.Cache
+C:\HITOS\Ver5.00\00.共通関数\obj\x86\Release\hitoscom.dll.licenses
+C:\HITOS\Ver5.00\00.共通関数\obj\x86\Release\hitoscom.dll
+C:\HITOS\Ver5.00\00.共通関数\obj\x86\Release\hitoscom.xml
+C:\HITOS\Ver5.00\00.共通関数\obj\x86\Release\hitoscom.pdb

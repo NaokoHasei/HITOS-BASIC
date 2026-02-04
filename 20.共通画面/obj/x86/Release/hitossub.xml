@@ -1,0 +1,54 @@
+﻿<?xml version="1.0"?>
+<doc>
+<assembly>
+<name>
+hitossub
+</name>
+</assembly>
+<members>
+<member name="F:hitossub.frmSH05.grdGdsCols.gds_grpnm">
+	<summary>商品区分名</summary>
+</member><member name="F:hitossub.frmSH05.grdGdsCols.maker_name">
+	<summary>メーカー名</summary>
+</member><member name="F:hitossub.frmSH05.grdGdsCols.gds_model">
+	<summary>商品機種</summary>
+</member><member name="F:hitossub.frmSH05.grdGdsCols.gds_type">
+	<summary>表品タイプ</summary>
+</member><member name="F:hitossub.frmSH05.grdGdsCols.gds_clr">
+	<summary>表品カラー</summary>
+</member><member name="F:hitossub.frmSH05.grdGdsCols.gds_year">
+	<summary>年式</summary>
+</member><member name="F:hitossub.frmSH05.grdGdsCols.gds_frmhed">
+	<summary>フレームナンバーHEAD</summary>
+</member><member name="F:hitossub.frmSH05.grdGdsCols.gds_ted">
+	<summary>排気量</summary>
+</member><member name="F:hitossub.frmSH05.grdGdsCols.ctg_nm">
+	<summary>カテゴリ名</summary>
+</member><member name="F:hitossub.frmSH05.grdGdsCols.gds_cd">
+	<summary>商品コード</summary>
+</member><member name="F:hitossub.frmSH05.grdGdsCols.hm_model">
+	<summary>社内機種</summary>
+</member><member name="F:hitossub.frmSH05.grdGdsCols.hm_type">
+	<summary>社内タイプ</summary>
+</member><member name="F:hitossub.frmSH05.grdGdsCols.hm_hes">
+	<summary>HES名</summary>
+</member><member name="F:hitossub.frmSH05.grdGdsCols.std_prc">
+	<summary>標準小売価格</summary>
+</member><member name="T:hitossub.frmSH05.grdGdsCols">
+	<summary>grdGdsグリッドカラム番号</summary>
+</member><member name="P:hitossub.My.Resources.Resources.ResourceManager">
+	<summary>
+  このクラスで使用されているキャッシュされた ResourceManager インスタンスを返します。
+</summary>
+</member><member name="P:hitossub.My.Resources.Resources.Culture">
+	<summary>
+  厳密に型指定されたこのリソース クラスを使用して、すべての検索リソースに対し、
+  現在のスレッドの CurrentUICulture プロパティをオーバーライドします。
+</summary>
+</member><member name="T:hitossub.My.Resources.Resources">
+	<summary>
+  ローカライズされた文字列などを検索するための、厳密に型指定されたリソース クラスです。
+</summary>
+</member>
+</members>
+</doc>

@@ -1,0 +1,10 @@
+C:\HITOS\Ver5.00\bin\Release\hitoscap.exe
+C:\HITOS\Ver5.00\bin\Release\hitoscap.pdb
+C:\HITOS\Ver5.00\bin\Release\hitoscap.xml
+C:\HITOS\Ver5.00\D.ハードコピー\obj\x86\Release\ResolveAssemblyReference.cache
+C:\HITOS\Ver5.00\D.ハードコピー\obj\x86\Release\hitoscap.CapTureFrm.resources
+C:\HITOS\Ver5.00\D.ハードコピー\obj\x86\Release\hitoscap.Resources.resources
+C:\HITOS\Ver5.00\D.ハードコピー\obj\x86\Release\hitoscap.vbproj.GenerateResource.Cache
+C:\HITOS\Ver5.00\D.ハードコピー\obj\x86\Release\hitoscap.exe
+C:\HITOS\Ver5.00\D.ハードコピー\obj\x86\Release\hitoscap.xml
+C:\HITOS\Ver5.00\D.ハードコピー\obj\x86\Release\hitoscap.pdb

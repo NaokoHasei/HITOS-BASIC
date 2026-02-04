@@ -1,0 +1,345 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="3.5" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">x86</Platform>
+    <ProductVersion>9.0.30729</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{361C65EC-A2A4-45F9-831B-18D491FA5A02}</ProjectGuid>
+    <DefineConstants>WIN32=True</DefineConstants>
+    <OutputType>WinExe</OutputType>
+    <TargetFrameworkVersion>v3.5</TargetFrameworkVersion>
+    <StartupObject>Sub Main</StartupObject>
+    <RootNamespace>hitosurk</RootNamespace>
+    <AssemblyName>hitosurk</AssemblyName>
+    <MyType>WindowsFormsWithCustomSubMain</MyType>
+    <OptionStrict>Off</OptionStrict>
+    <ApplicationIcon>9001HITOS.ico</ApplicationIcon>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|x86' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <DefineConstants>WIN32=True</DefineConstants>
+    <OutputPath>..\bin\Debug\</OutputPath>
+    <DocumentationFile>hitosurk.xml</DocumentationFile>
+    <PlatformTarget>x86</PlatformTarget>
+    <NoWarn>41999,42016,42017,42018,42019,42024,42030,42032,42036,42099,42104,42105,42106,42107,42108,42109</NoWarn>
+    <RegisterForComInterop>False</RegisterForComInterop>
+    <UseVSHostingProcess>false</UseVSHostingProcess>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|x86' ">
+    <DebugType>pdbonly</DebugType>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <DefineConstants>WIN32=True</DefineConstants>
+    <Optimize>true</Optimize>
+    <OutputPath>..\bin\Release\</OutputPath>
+    <DocumentationFile>hitosurk.xml</DocumentationFile>
+    <PlatformTarget>x86</PlatformTarget>
+    <NoWarn>41999,42016,42017,42018,42019,42024,42030,42032,42036,42099,42104,42105,42106,42107,42108,42109</NoWarn>
+    <RegisterForComInterop>False</RegisterForComInterop>
+    <UseVSHostingProcess>false</UseVSHostingProcess>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Core">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Xml.Linq">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="CodeArchitects.VBLibrary, Version=1.0.0.0, Culture=neutral, PublicKeyToken=3c0f03a050e3c4e0">
+      <Private>True</Private>
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>SupportDLLs\CodeArchitects.VBLibrary.dll</HintPath>
+    </Reference>
+    <Reference Include="VSFlex7, Version=1.0.0.0, Culture=neutral, PublicKeyToken=b5560f044823c548">
+      <Private>True</Private>
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\ocx\vsflex7_wpocx\bin\release\VSFlex7.dll</HintPath>
+    </Reference>
+    <Reference Include="xDrop_WPOCX, Version=1.0.4067.26269, Culture=neutral, PublicKeyToken=null">
+      <Private>True</Private>
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\ocx\xdrop_wpocx\bin\release\xDrop_WPOCX.dll</HintPath>
+    </Reference>
+    <Reference Include="AxxDrop, Version=4.1.0.0, Culture=neutral, PublicKeyToken=b5560f044823c548">
+      <Private>True</Private>
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\ocx\xdrop_wpocx\bin\release\AxxDrop.dll</HintPath>
+    </Reference>
+    <Reference Include="xCombo_WPOCX, Version=1.0.4067.26293, Culture=neutral, PublicKeyToken=null">
+      <Private>True</Private>
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\ocx\xcombo_wpocx\bin\release\xCombo_WPOCX.dll</HintPath>
+    </Reference>
+    <Reference Include="AxxCombo, Version=4.2.0.0, Culture=neutral, PublicKeyToken=b5560f044823c548">
+      <Private>True</Private>
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\ocx\xcombo_wpocx\bin\release\AxxCombo.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Import Include="Microsoft.VisualBasic" />
+    <Import Include="System" />
+    <Import Include="System.Collections" />
+    <Import Include="System.Collections.Generic" />
+    <Import Include="System.Data" />
+    <Import Include="System.Drawing" />
+    <Import Include="System.Diagnostics" />
+    <Import Include="System.Windows.Forms" />
+    <Import Include="System.Linq" />
+    <Import Include="System.Xml.Linq" />
+    <Import Include="CodeArchitects.VB6Library" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="frmGetDate.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmGetDate.Designer.vb">
+      <DependentUpon>frmGetDate.vb</DependentUpon>
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmUK01.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmUK01.Designer.vb">
+      <DependentUpon>frmUK01.vb</DependentUpon>
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmUK11A.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmUK11A.Designer.vb">
+      <DependentUpon>frmUK11A.vb</DependentUpon>
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmUK11B.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmUK11B.Designer.vb">
+      <DependentUpon>frmUK11B.vb</DependentUpon>
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmUK12.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmUK12.Designer.vb">
+      <DependentUpon>frmUK12.vb</DependentUpon>
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmUK13.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmUK13.Designer.vb">
+      <DependentUpon>frmUK13.vb</DependentUpon>
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmUK14.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmUK14.Designer.vb">
+      <DependentUpon>frmUK14.vb</DependentUpon>
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmUK15.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmUK15.Designer.vb">
+      <DependentUpon>frmUK15.vb</DependentUpon>
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmUK17.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmUK17.Designer.vb">
+      <DependentUpon>frmUK17.vb</DependentUpon>
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmUK18.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmUK18.Designer.vb">
+      <DependentUpon>frmUK18.vb</DependentUpon>
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmUK19.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmUK19.Designer.vb">
+      <DependentUpon>frmUK19.vb</DependentUpon>
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmUK20.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmUK20.Designer.vb">
+      <DependentUpon>frmUK20.vb</DependentUpon>
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmUK21.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmUK21.Designer.vb">
+      <DependentUpon>frmUK21.vb</DependentUpon>
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HITOS_DEF.vb" />
+    <Compile Include="mdlUK_main.vb" />
+    <Compile Include="mdlUK01.vb" />
+    <Compile Include="mdlUK11.vb" />
+    <Compile Include="mdlUK12.vb" />
+    <Compile Include="WaitForm.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="WaitForm.Designer.vb">
+      <DependentUpon>WaitForm.vb</DependentUpon>
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="My Project\AssemblyInfo.vb" />
+    <Compile Include="My Project\VisualBasic6.Support.vb" />
+    <Compile Include="My Project\Application.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Application.myapp</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Resources.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Settings.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="frmGetDate.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>frmGetDate.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmUK01.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>frmUK01.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmUK11A.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>frmUK11A.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmUK11B.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>frmUK11B.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmUK12.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>frmUK12.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmUK13.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>frmUK13.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmUK14.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>frmUK14.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmUK15.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>frmUK15.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmUK17.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>frmUK17.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmUK18.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>frmUK18.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmUK19.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>frmUK19.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmUK20.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>frmUK20.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmUK21.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>frmUK21.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="My Project\licenses.licx" />
+    <EmbeddedResource Include="WaitForm.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>WaitForm.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="My Project\Resources.resx">
+      <Generator>VbMyResourcesResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.vb</LastGenOutput>
+      <CustomToolNamespace>My.Resources</CustomToolNamespace>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="My Project\Application.myapp">
+      <Generator>MyApplicationCodeGenerator</Generator>
+      <LastGenOutput>Application.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="My Project\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <CustomToolNamespace>My</CustomToolNamespace>
+      <LastGenOutput>Settings.Designer.vb</LastGenOutput>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="C1.Win.C1Command.2, Version=2.0.20102.19455, Culture=neutral, PublicKeyToken=e808566f358766d8, processorArchitecture=MSIL" />
+    <Reference Include="C1.Win.C1FlexGrid.2, Version=2.6.20101.546, Culture=neutral, PublicKeyToken=79882d576c6336da" />
+    <Reference Include="GrapeCity.Framework.InputMan.v21, Version=2.1.2010.303, Culture=neutral, PublicKeyToken=fdd90f5c44b73170" />
+    <Reference Include="GrapeCity.Win.Editors.v60, Version=6.0.2010.518, Culture=neutral, PublicKeyToken=0ce01a33ce55ca12" />
+    <Reference Include="hitosbuy, Version=5.0.0.0, Culture=neutral, processorArchitecture=x86">
+      <Private>False</Private>
+      <HintPath>..\bin\Release\hitosbuy.dll</HintPath>
+    </Reference>
+    <Reference Include="hitoscom, Version=5.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\bin\Release\hitoscom.dll</HintPath>
+    </Reference>
+    <Reference Include="hitossub, Version=5.0.0.0, Culture=neutral, processorArchitecture=x86">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Microsoft.VisualBasic.PowerPacks, Version=9.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL" />
+  </ItemGroup>
+  <ItemGroup>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bmp9004.bmp" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bmp9007.bmp" />
+  </ItemGroup>
+  <ItemGroup>
+    <COMReference Include="ADODB">
+      <Guid>{00000205-0000-0010-8000-00AA006D2EA4}</Guid>
+      <VersionMajor>2</VersionMajor>
+      <VersionMinor>5</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>primary</WrapperTool>
+      <Isolated>False</Isolated>
+    </COMReference>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="9001HITOS.ico" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.VisualBasic.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

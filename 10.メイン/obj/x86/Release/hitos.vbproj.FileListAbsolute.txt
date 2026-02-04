@@ -1,0 +1,15 @@
+C:\HITOS\Ver5.00\bin\Release\hitos.exe
+C:\HITOS\Ver5.00\bin\Release\hitos.pdb
+C:\HITOS\Ver5.00\bin\Release\hitos.xml
+C:\HITOS\Ver5.00\10.メイン\obj\x86\Release\ResolveAssemblyReference.cache
+C:\HITOS\Ver5.00\10.メイン\obj\x86\Release\Interop.Threed.dll
+C:\HITOS\Ver5.00\10.メイン\obj\x86\Release\AxInterop.Threed.dll
+C:\HITOS\Ver5.00\10.メイン\obj\x86\Release\hitos.vbproj.ResolveComReference.cache
+C:\HITOS\Ver5.00\10.メイン\obj\x86\Release\hitos.frmMN01.resources
+C:\HITOS\Ver5.00\10.メイン\obj\x86\Release\hitos.frmMN02.resources
+C:\HITOS\Ver5.00\10.メイン\obj\x86\Release\hitos.Resources.resources
+C:\HITOS\Ver5.00\10.メイン\obj\x86\Release\hitos.vbproj.GenerateResource.Cache
+C:\HITOS\Ver5.00\10.メイン\obj\x86\Release\hitos.exe.licenses
+C:\HITOS\Ver5.00\10.メイン\obj\x86\Release\hitos.exe
+C:\HITOS\Ver5.00\10.メイン\obj\x86\Release\hitos.xml
+C:\HITOS\Ver5.00\10.メイン\obj\x86\Release\hitos.pdb

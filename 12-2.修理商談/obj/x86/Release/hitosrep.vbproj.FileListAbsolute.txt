@@ -1,0 +1,17 @@
+C:\HITOS\Ver5.00\bin\Release\hitosrep.exe
+C:\HITOS\Ver5.00\bin\Release\hitosrep.pdb
+C:\HITOS\Ver5.00\bin\Release\hitosrep.xml
+C:\HITOS\Ver5.00\12-2.修理商談\obj\x86\Release\ResolveAssemblyReference.cache
+C:\HITOS\Ver5.00\12-2.修理商談\obj\x86\Release\hitosrep.vbproj.ResolveComReference.cache
+C:\HITOS\Ver5.00\12-2.修理商談\obj\x86\Release\hitosrep.frmGetDate.resources
+C:\HITOS\Ver5.00\12-2.修理商談\obj\x86\Release\hitosrep.frmSY01.resources
+C:\HITOS\Ver5.00\12-2.修理商談\obj\x86\Release\hitosrep.frmSY02.resources
+C:\HITOS\Ver5.00\12-2.修理商談\obj\x86\Release\hitosrep.frmSY03.resources
+C:\HITOS\Ver5.00\12-2.修理商談\obj\x86\Release\hitosrep.frmSY04.resources
+C:\HITOS\Ver5.00\12-2.修理商談\obj\x86\Release\hitosrep.WaitForm.resources
+C:\HITOS\Ver5.00\12-2.修理商談\obj\x86\Release\hitosrep.Resources.resources
+C:\HITOS\Ver5.00\12-2.修理商談\obj\x86\Release\hitosrep.vbproj.GenerateResource.Cache
+C:\HITOS\Ver5.00\12-2.修理商談\obj\x86\Release\hitosrep.exe.licenses
+C:\HITOS\Ver5.00\12-2.修理商談\obj\x86\Release\hitosrep.exe
+C:\HITOS\Ver5.00\12-2.修理商談\obj\x86\Release\hitosrep.xml
+C:\HITOS\Ver5.00\12-2.修理商談\obj\x86\Release\hitosrep.pdb

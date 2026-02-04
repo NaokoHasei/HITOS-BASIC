@@ -1,0 +1,8 @@
+C:\HITOS\Ver5.00\13.登録書類\obj\x86\Debug\ResolveAssemblyReference.cache
+C:\HITOS\Ver5.00\13.登録書類\obj\x86\Debug\Interop.Threed.dll
+C:\HITOS\Ver5.00\13.登録書類\obj\x86\Debug\AxInterop.Threed.dll
+C:\HITOS\Ver5.00\13.登録書類\obj\x86\Debug\hitosrpt.vbproj.ResolveComReference.cache
+C:\HITOS\Ver5.00\13.登録書類\obj\x86\Debug\hitosrpt.frmTR01.resources
+C:\HITOS\Ver5.00\13.登録書類\obj\x86\Debug\hitosrpt.Resources.resources
+C:\HITOS\Ver5.00\13.登録書類\obj\x86\Debug\hitosrpt.vbproj.GenerateResource.Cache
+C:\HITOS\Ver5.00\13.登録書類\obj\x86\Debug\hitosrpt.exe.licenses

@@ -1,0 +1,10 @@
+C:\HITOS\Ver5.00\bin\Debug\BackupFiles.exe
+C:\HITOS\Ver5.00\bin\Debug\BackupFiles.pdb
+C:\HITOS\Ver5.00\bin\Debug\BackupFiles.xml
+C:\HITOS\Ver5.00\ファイルバックアップツール\obj\x86\Debug\ResolveAssemblyReference.cache
+C:\HITOS\Ver5.00\ファイルバックアップツール\obj\x86\Debug\BackupFiles.frmMain.resources
+C:\HITOS\Ver5.00\ファイルバックアップツール\obj\x86\Debug\BackupFiles.Resources.resources
+C:\HITOS\Ver5.00\ファイルバックアップツール\obj\x86\Debug\BackupFiles.vbproj.GenerateResource.Cache
+C:\HITOS\Ver5.00\ファイルバックアップツール\obj\x86\Debug\BackupFiles.exe
+C:\HITOS\Ver5.00\ファイルバックアップツール\obj\x86\Debug\BackupFiles.xml
+C:\HITOS\Ver5.00\ファイルバックアップツール\obj\x86\Debug\BackupFiles.pdb

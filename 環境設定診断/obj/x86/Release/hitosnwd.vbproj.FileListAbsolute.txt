@@ -1,0 +1,12 @@
+C:\HITOS\Ver5.00\bin\Release\hitosnwd.exe
+C:\HITOS\Ver5.00\bin\Release\hitosnwd.pdb
+C:\HITOS\Ver5.00\bin\Release\hitosnwd.xml
+C:\HITOS\Ver5.00\環境設定診断\obj\x86\Release\ResolveAssemblyReference.cache
+C:\HITOS\Ver5.00\環境設定診断\obj\x86\Release\hitosnwd.vbproj.ResolveComReference.cache
+C:\HITOS\Ver5.00\環境設定診断\obj\x86\Release\hitosnwd.frmLog.resources
+C:\HITOS\Ver5.00\環境設定診断\obj\x86\Release\hitosnwd.frmMain.resources
+C:\HITOS\Ver5.00\環境設定診断\obj\x86\Release\hitosnwd.Resources.resources
+C:\HITOS\Ver5.00\環境設定診断\obj\x86\Release\hitosnwd.vbproj.GenerateResource.Cache
+C:\HITOS\Ver5.00\環境設定診断\obj\x86\Release\hitosnwd.exe
+C:\HITOS\Ver5.00\環境設定診断\obj\x86\Release\hitosnwd.xml
+C:\HITOS\Ver5.00\環境設定診断\obj\x86\Release\hitosnwd.pdb
